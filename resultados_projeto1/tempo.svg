@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="400">
+<text x="350.0" y="28" text-anchor="middle">Tempo médio (s)</text>
+<path d="M65,340.0 H635" stroke="#ddd"/>
+<text x="57" y="344.0" text-anchor="end">0</text>
+<path d="M65,268.8 H635" stroke="#ddd"/>
+<text x="57" y="272.8" text-anchor="end">7.72e-05</text>
+<path d="M65,197.5 H635" stroke="#ddd"/>
+<text x="57" y="201.5" text-anchor="end">0.000154</text>
+<path d="M65,126.3 H635" stroke="#ddd"/>
+<text x="57" y="130.3" text-anchor="end">0.000231</text>
+<path d="M65,55.0 H635" stroke="#ddd"/>
+<text x="57" y="59.0" text-anchor="end">0.000309</text>
+<text x="65.0" y="360" text-anchor="middle">5</text>
+<text x="179.0" y="360" text-anchor="middle">8</text>
+<text x="293.0" y="360" text-anchor="middle">11</text>
+<text x="407.0" y="360" text-anchor="middle">14</text>
+<text x="521.0" y="360" text-anchor="middle">17</text>
+<text x="635.0" y="360" text-anchor="middle">20</text>
+<polyline points="65.0,323.7 179.0,303.8 293.0,270.4 407.0,225.7 521.0,167.2 635.0,80.9" fill="none" stroke="#1769aa" stroke-width="2"/>
+<circle cx="65.0" cy="323.7" r="4" fill="#1769aa"/>
+<circle cx="179.0" cy="303.8" r="4" fill="#1769aa"/>
+<circle cx="293.0" cy="270.4" r="4" fill="#1769aa"/>
+<circle cx="407.0" cy="225.7" r="4" fill="#1769aa"/>
+<circle cx="521.0" cy="167.2" r="4" fill="#1769aa"/>
+<circle cx="635.0" cy="80.9" r="4" fill="#1769aa"/>
+<text x="645" y="55" fill="#1769aa">BFS</text>
+<polyline points="65.0,332.4 179.0,323.8 293.0,314.5 407.0,309.1 521.0,303.8 635.0,272.7" fill="none" stroke="#e87500" stroke-width="2"/>
+<circle cx="65.0" cy="332.4" r="4" fill="#e87500"/>
+<circle cx="179.0" cy="323.8" r="4" fill="#e87500"/>
+<circle cx="293.0" cy="314.5" r="4" fill="#e87500"/>
+<circle cx="407.0" cy="309.1" r="4" fill="#e87500"/>
+<circle cx="521.0" cy="303.8" r="4" fill="#e87500"/>
+<circle cx="635.0" cy="272.7" r="4" fill="#e87500"/>
+<text x="645" y="73" fill="#e87500">DFS</text>
+<text x="350.0" y="385" text-anchor="middle">Lado do grid</text></svg>

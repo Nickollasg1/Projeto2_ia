@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="400">
+<text x="350.0" y="28" text-anchor="middle">Fronteira máxima (média)</text>
+<path d="M65,340.0 H635" stroke="#ddd"/>
+<text x="57" y="344.0" text-anchor="end">0</text>
+<path d="M65,268.8 H635" stroke="#ddd"/>
+<text x="57" y="272.8" text-anchor="end">9.74</text>
+<path d="M65,197.5 H635" stroke="#ddd"/>
+<text x="57" y="201.5" text-anchor="end">19.5</text>
+<path d="M65,126.2 H635" stroke="#ddd"/>
+<text x="57" y="130.2" text-anchor="end">29.2</text>
+<path d="M65,55.0 H635" stroke="#ddd"/>
+<text x="57" y="59.0" text-anchor="end">38.9</text>
+<text x="65.0" y="360" text-anchor="middle">5</text>
+<text x="179.0" y="360" text-anchor="middle">8</text>
+<text x="293.0" y="360" text-anchor="middle">11</text>
+<text x="407.0" y="360" text-anchor="middle">14</text>
+<text x="521.0" y="360" text-anchor="middle">17</text>
+<text x="635.0" y="360" text-anchor="middle">20</text>
+<polyline points="65.0,308.5 179.0,286.6 293.0,263.9 407.0,242.7 521.0,220.0 635.0,203.1" fill="none" stroke="#1769aa" stroke-width="2"/>
+<circle cx="65.0" cy="308.5" r="4" fill="#1769aa"/>
+<circle cx="179.0" cy="286.6" r="4" fill="#1769aa"/>
+<circle cx="293.0" cy="263.9" r="4" fill="#1769aa"/>
+<circle cx="407.0" cy="242.7" r="4" fill="#1769aa"/>
+<circle cx="521.0" cy="220.0" r="4" fill="#1769aa"/>
+<circle cx="635.0" cy="203.1" r="4" fill="#1769aa"/>
+<text x="645" y="55" fill="#1769aa">BFS</text>
+<polyline points="65.0,302.7 179.0,258.8 293.0,219.2 407.0,179.0 521.0,132.1 635.0,80.9" fill="none" stroke="#e87500" stroke-width="2"/>
+<circle cx="65.0" cy="302.7" r="4" fill="#e87500"/>
+<circle cx="179.0" cy="258.8" r="4" fill="#e87500"/>
+<circle cx="293.0" cy="219.2" r="4" fill="#e87500"/>
+<circle cx="407.0" cy="179.0" r="4" fill="#e87500"/>
+<circle cx="521.0" cy="132.1" r="4" fill="#e87500"/>
+<circle cx="635.0" cy="80.9" r="4" fill="#e87500"/>
+<text x="645" y="73" fill="#e87500">DFS</text>
+<text x="350.0" y="385" text-anchor="middle">Lado do grid</text></svg>
