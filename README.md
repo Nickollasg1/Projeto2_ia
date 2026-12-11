@@ -1,26 +1,30 @@
-# Projeto 2: avaliação de árvores de decisão
+# Descrição dos Projetos 1 e 2
 
-## Objetivo
+## Projeto 1: comparação entre BFS e DFS em grids com obstáculos
 
-O projeto analisa como a profundidade máxima de uma árvore de decisão afeta seu desempenho de classificação e compara os resultados em treino e validação.
+O arquivo `Projeto1.py` compara dois algoritmos de busca, BFS e DFS, em grades com obstáculos. Cada grade tem início no canto superior esquerdo e objetivo no canto inferior direito. Os obstáculos são gerados aleatoriamente, mas um corredor é mantido livre para garantir que exista uma rota.
 
-## Dados e método
+O experimento avalia grades de tamanhos 5, 8, 11, 14, 17 e 20. Para cada tamanho, são criados dez mapas, e os dois algoritmos são executados nos mesmos mapas. O script registra o tempo de busca, a quantidade de estados descobertos e o tamanho máximo da fronteira de busca.
 
-O script gera um conjunto sintético de duas classes usando `make_moons`, com 600 amostras, ruído de 0,30 e semente aleatória 42. Em seguida, avalia árvores de decisão com profundidades máximas de 1, 2, 3, 4, 5, 6, 8, 12 e 16.
+Ao final, são gerados três gráficos em formato SVG, salvos na pasta `resultados_projeto1`: `tempo.svg`, `estados_gerados.svg` e `fronteira_maxima.svg`. O projeto usa bibliotecas incluídas no Python.
 
-A avaliação usa validação cruzada estratificada em cinco partições, com embaralhamento e semente fixa. Para cada profundidade, são calculados F1, precisão e recall na validação, além do F1 no treino. O script também informa o desvio padrão do F1 entre as partições de validação e identifica a profundidade com maior F1 médio de validação. As métricas de precisão, recall e F1 consideram a classe 1 como positiva.
+## Projeto 2: impacto da profundidade máxima de uma árvore de decisão na generalização
 
-## Arquivos
+O arquivo `Projeto2.py` avalia como a profundidade máxima de uma árvore de decisão influencia a classificação. Para isso, gera um conjunto sintético com 600 amostras e duas classes, usando a função `make_moons`.
 
-- `Projeto2.py`: gera os dados, executa as avaliações, imprime os resultados no terminal e cria o gráfico comparativo.
-- `grafico_projeto2.png`: gráfico do F1 médio em treino e validação para cada profundidade avaliada. O script salva ou atualiza esse arquivo no diretório de execução.
+O script compara árvores com profundidades máximas de 1, 2, 3, 4, 5, 6, 8, 12 e 16. A avaliação usa validação cruzada estratificada com cinco partições. Para cada profundidade, calcula o F1 no treino e na validação, além da precisão, do recall e do desvio padrão do F1 na validação. Depois, informa qual das profundidades avaliadas obteve o maior F1 médio de validação.
+
+Os resultados são apresentados no terminal. O script também cria o gráfico `grafico_projeto2.png`, que compara o F1 médio de treino e validação. Para executar esse projeto, são necessárias as bibliotecas `scikit-learn` e `matplotlib`.
 
 ## Como executar
 
-Instale Python e as bibliotecas `scikit-learn` e `matplotlib`. Depois, no diretório do projeto, execute:
+Execute cada arquivo Python a partir do terminal:
 
+```bash
+python Projeto1.py
+```
 ```bash
 python Projeto2.py
 ```
 
-O programa apresenta uma tabela com as métricas e a melhor profundidade encontrada. Também salva o gráfico em `grafico_projeto2.png` e tenta exibi-lo na tela.
+O primeiro script salva os gráficos SVG na pasta `resultados_projeto1`. O segundo apresenta as métricas no terminal, salva o gráfico PNG e tenta exibi-lo na tela.
